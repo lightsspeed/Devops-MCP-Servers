@@ -1,0 +1,19 @@
+{
+    "Version": "2012-10-17",
+    "Statement": [
+        {
+            "Sid": "CostExplorerAccess",
+            "Effect": "Allow",
+            "Action": [
+                "ce:GetCostAndUsage",
+                "ce:GetCostForecast",
+                "ce:GetSavingsPlansCoverage",
+                "ce:GetReservationCoverage",
+                "pricing:GetProducts",
+                "pricing:DescribeServices",
+                "pricing:GetAttributeValues"
+            ],
+            "Resource": "*"
+        }
+    ]
+}

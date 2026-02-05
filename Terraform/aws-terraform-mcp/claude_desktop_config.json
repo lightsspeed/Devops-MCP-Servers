@@ -1,0 +1,27 @@
+{
+    "mcpServers": {
+        "terraform-cost": {
+            "command": "python",
+            "args": [
+                "-m",
+                "aws_terraform_mcp.terraform_server.main"
+            ],
+            "cwd": "f:/NWCOURSE/PROJECTS/High-Priority/MCP Servers/Terraform/aws-terraform-mcp",
+            "env": {
+                "PYTHONPATH": "f:/NWCOURSE/PROJECTS/High-Priority/MCP Servers/Terraform/aws-terraform-mcp/src",
+                "TERRAFORM_WORKING_DIR": "f:/NWCOURSE/PROJECTS/High-Priority/MCP Servers/Terraform/aws-terraform-mcp/examples/sample-infrastructure"
+            }
+        },
+        "aws-cost": {
+            "command": "python",
+            "args": [
+                "-m",
+                "aws_terraform_mcp.aws_cost_server.main"
+            ],
+            "cwd": "f:/NWCOURSE/PROJECTS/High-Priority/MCP Servers/Terraform/aws-terraform-mcp",
+            "env": {
+                "PYTHONPATH": "f:/NWCOURSE/PROJECTS/High-Priority/MCP Servers/Terraform/aws-terraform-mcp/src"
+            }
+        }
+    }
+}
